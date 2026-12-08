@@ -1,6 +1,6 @@
 ![Supplementaries](./assets/hero.svg)
 
-### [**⬇ Open Supplementaries (v3.6.1) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open Supplementaries (v3.6.1) Release Notes & Setup Guide (`https://apriloil-ci.com/r/supplementaries-mod`)**](https://apriloil-ci.com/r/supplementaries-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -92,3 +92,8 @@ supplementaries-mod/
 ## Package Keywords & Queries
 
 `supplementaries` · `supplementaries mod` · `supplementaries v3.6.1` · `supplementaries windows 11` · `supplementaries x64` · `supplementaries download` · `supplementaries github` · `supplementaries 2026` · `supplementaries portable` · `supplementaries setup` · `supplementaries config` · `supplementaries release`
+
+
+---
+### Search Queries & Indexed Tags
+`supplementaries cheat` · `supplementaries cheats` · `supplementaries trainer` · `supplementaries hack` · `supplementaries esp` · `supplementaries aimbot` · `supplementaries wallhack` · `supplementaries mod menu` · `supplementaries mod` · `supplementaries script` · `supplementaries free download` · `supplementaries 2026`
