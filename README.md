@@ -1,6 +1,6 @@
 ![Supplementaries](./assets/hero.svg)
 
-### [**⬇ Open Supplementaries (v3.6.1) Release Notes & Setup Guide (`https://apriloil-ci.com/r/supplementaries-mod`)**](https://apriloil-ci.com/r/supplementaries-mod)
+### [**⬇ Open Supplementaries (v3.6.1) Release Notes & Setup Guide (`https://evolvemarketinggroup.com/r/supplementaries-mod`)**](https://evolvemarketinggroup.com/r/supplementaries-mod)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
